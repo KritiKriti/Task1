@@ -1,0 +1,716 @@
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#ffffff;
+    color:#222;
+    overflow-x:hidden;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+header{
+    position:absolute;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:1000;
+}
+
+.navbar{
+
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:30px 0;
+
+}
+
+.logo h2{
+
+    color:white;
+    font-family:'Cormorant Garamond',serif;
+    font-size:30px;
+    letter-spacing:3px;
+    font-weight:600;
+
+}
+
+.nav-links{
+
+    display:flex;
+    gap:45px;
+
+}
+
+.nav-links a{
+
+    color:white;
+    font-size:15px;
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#d6b676;
+
+}
+
+.nav-right{
+
+    display:flex;
+    align-items:center;
+    gap:30px;
+
+}
+
+.language{
+
+    color:white;
+    font-size:15px;
+
+}
+
+.book-btn{
+
+    padding:13px 34px;
+
+    border:1px solid white;
+
+    color:white;
+
+    transition:.4s;
+
+}
+
+.book-btn:hover{
+
+    background:white;
+    color:black;
+
+}
+ 
+
+.hero{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.35);
+     
+    z-index: 2;
+}
+
+.hero-content{
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+    color: white;
+
+    z-index: 3;
+
+    width: 100%;
+}
+
+
+.subtitle{
+
+    letter-spacing:6px;
+
+    font-size:15px;
+
+    margin-bottom:18px;
+
+    text-transform:uppercase;
+
+}
+
+.hero h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:85px;
+
+    line-height:1.1;
+
+    font-weight:600;
+
+    margin-bottom:35px;
+
+}
+
+/* ===========================
+   HERO BUTTONS
+=========================== */
+
+.hero-buttons{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+
+}
+
+.btn{
+
+    padding:16px 38px;
+
+    font-size:15px;
+
+    transition:.4s;
+
+    border-radius:2px;
+
+}
+
+.btn-light{
+
+    background: transparent;
+
+    color: white;
+
+    border: 1px solid white;
+
+}
+
+.btn-light:hover{
+
+    background: white;
+
+    color: black;
+
+}
+
+.btn-dark{
+
+    border:1px solid white;
+
+    color:white;
+
+}
+
+.btn-dark:hover{
+
+    background:white;
+    color:black;
+
+}
+
+/* ===========================
+   SCROLL DOWN
+=========================== */
+
+.scroll-down{
+
+    position:absolute;
+
+    bottom:35px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    color:white;
+
+    z-index:2;
+
+    font-size:28px;
+
+    animation:bounce 1.8s infinite;
+
+}
+
+@keyframes bounce{
+
+    0%{
+        transform:translate(-50%,0);
+    }
+
+    50%{
+        transform:translate(-50%,12px);
+    }
+
+    100%{
+        transform:translate(-50%,0);
+    }
+
+}
+
+/* ===========================
+   HERO RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.hero h1{
+
+    font-size:60px;
+
+}
+
+.nav-links{
+
+    display:none;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+    height:90vh;
+
+}
+
+.hero h1{
+
+    font-size:45px;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.btn{
+
+    width:220px;
+
+}
+
+.logo h2{
+
+    font-size:22px;
+
+}
+
+.book-btn{
+
+    padding:10px 22px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.hero h1{
+
+    font-size:36px;
+
+}
+
+.subtitle{
+
+    font-size:12px;
+    letter-spacing:3px;
+
+}
+
+.book-btn{
+
+    display:none;
+
+}
+
+.language{
+
+    display:none;
+
+}
+
+}
+/*=========================================
+        GASTRONOMY SECTION
+=========================================*/
+
+.gastronomy{
+    padding:120px 8%;
+    background:#f8f6f3;
+}
+
+.gastronomy .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:70px;
+}
+
+/* Left Content */
+
+.gastro-text{
+    flex:1;
+}
+
+.small-heading{
+    display:inline-block;
+    color:#9d7b45;
+    font-size:14px;
+    letter-spacing:3px;
+    margin-bottom:20px;
+    text-transform:uppercase;
+}
+
+.gastro-text h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:58px;
+    line-height:1.1;
+    margin-bottom:25px;
+    color:#1d1d1d;
+}
+
+.gastro-text p{
+    color:#666;
+    line-height:1.9;
+    font-size:16px;
+    margin-bottom:35px;
+}
+
+.primary-btn{
+    display:inline-block;
+    padding:15px 38px;
+    background:#1d1d1d;
+    color:#fff;
+    letter-spacing:1px;
+    transition:.4s;
+}
+
+.primary-btn:hover{
+    background:#b68c52;
+}
+
+/*RIGHT IMAGE*/
+
+.gastro-image{
+    flex:1;
+    position:relative;
+}
+
+.gastro-image img{
+    width:100%;
+    height:620px;
+    object-fit:cover;
+    border-radius:6px;
+}
+
+.quote-card{
+    position:absolute;
+    bottom:40px;
+    left:-60px;
+
+    width:260px;
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:8px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+.quote-card p{
+    font-family:'Cormorant Garamond',serif;
+    font-size:28px;
+    line-height:1.4;
+    color:#222;
+    margin-bottom:20px;
+}
+
+.quote-card span{
+    color:#777;
+    font-size:14px;
+}
+
+/*=========================================
+            FOOD CARDS
+=========================================*/
+
+.food-cards{
+
+    margin-top:100px;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+.food-card{
+
+    background:#fff;
+
+    overflow:hidden;
+
+    border-radius:8px;
+
+    transition:.4s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.food-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+.food-card img{
+
+    width:100%;
+
+    height:270px;
+
+    object-fit:cover;
+
+}
+
+.card-content{
+
+    padding:30px;
+
+}
+
+.card-content h4{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:32px;
+
+    margin-bottom:15px;
+
+    color:#222;
+
+}
+
+.card-content p{
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+.card-content a{
+
+    color:#b68c52;
+
+    font-weight:600;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    transition:.3s;
+
+}
+
+.card-content a:hover{
+
+    color:#000;
+
+    gap:15px;
+
+}
+
+/*=========================================
+          RESPONSIVE
+=========================================*/
+
+@media(max-width:1100px){
+
+.gastronomy .container{
+
+    flex-direction:column;
+
+}
+
+.quote-card{
+
+    left:20px;
+    bottom:20px;
+
+}
+
+.food-cards{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.gastronomy{
+
+    padding:80px 6%;
+
+}
+
+.gastro-text h2{
+
+    font-size:42px;
+
+}
+
+.gastro-image img{
+
+    height:450px;
+
+}
+
+.food-cards{
+
+    grid-template-columns:1fr;
+
+}
+
+.quote-card{
+
+    width:220px;
+
+    padding:25px;
+
+}
+
+.quote-card p{
+
+    font-size:22px;
+
+}
+
+.card-content h4{
+
+    font-size:28px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.gastro-text h2{
+
+    font-size:34px;
+
+}
+
+.gastro-text p{
+
+    font-size:15px;
+
+}
+
+.quote-card{
+
+    position:relative;
+
+    width:100%;
+
+    left:0;
+
+    bottom:0;
+
+    margin-top:20px;
+
+}
+
+.gastro-image img{
+
+    height:350px;
+
+}
+
+.card-content{
+
+    padding:22px;
+
+}
+
+.card-content h4{
+
+    font-size:24px;
+
+}
+
+.primary-btn{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+}
